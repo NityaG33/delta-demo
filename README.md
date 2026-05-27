@@ -1,2 +1,2 @@
 # delta-demo
-A demo repo for learning Git and GitHub
+A demo repo for learning Git and GitHub.
